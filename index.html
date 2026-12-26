@@ -7,14 +7,42 @@
     <meta name="description" content="Skills için proje <3">
     <style>
       body{
-        background: black;
-        font-family: arial;
+        background: rgb(30, 30, 30);
+        font-family: arial, sans-serif;
         color: white;
+        padding: 0;
+        margin: 0;
+        border: 0 solid black;
+      }
+      #sayfa1, #sayfa2, #sayfa3 {
+        display: none;
         position: relative;
       }
     </style>
   </head>
   <body>
-    <p>Hello, world!</p>
+    
+    <div id="sayfa1">
+      <p>Selamlar, ben Süleyman</p>
+    </div>
+
+    <div id="sayfa2">
+      
+    </div>
+
+    <div id="sayfa3">
+      
+    </div>
+    <button id="geriGit">geri</button>
+    <button id="ileriGit">ileri</button>
+    <script>
+      const sayfa1 = document.getElementById("sayfa1");
+      const sayfa2 = document.getElementById("sayfa2");
+      const sayfa3 = document.getElementById("sayfa3");
+      let mevcut = 1;
+      sayfaCevir(){
+        eval("sayfa" + mevcut + ".style.display='block'");
+      } sayfaCevir();
+    </script>
   </body>
 </html>
