@@ -17,13 +17,28 @@
       #sayfa1, #sayfa2, #sayfa3 {
         display: none;
         position: relative;
+        width: 100vw;
+      }
+      #baslik{
+        font-size: 16px;
+        text-align: center;
+        position: absolute;
+        top: 10px;
+      }
+      #ileriGit, #geriGit{
+        position: absolute;
+        background: rgb(30, 30,30);
+        color: white;
+        border: 1px solid white;
+        text-align: center;
+        padding: 5px 10px;
       }
     </style>
   </head>
   <body>
     
     <div id="sayfa1">
-      <p>Selamlar, ben Süleyman</p>
+      <p id="baslik"><strong>Selamlar, ben Süleyman!</strong></p>
     </div>
 
     <div id="sayfa2">
@@ -39,10 +54,17 @@
       const sayfa1 = document.getElementById("sayfa1");
       const sayfa2 = document.getElementById("sayfa2");
       const sayfa3 = document.getElementById("sayfa3");
+      const ileriGit = document.getElementById("ileriGit");
+      const geriGit = document.getElementById("geriGit");
       let mevcut = 1;
-      sayfaCevir(){
+      function sayfaCevir(){
         eval("sayfa" + mevcut + ".style.display='block'");
       } sayfaCevir();
+
+      geriGit.style.left = "5px";
+      geriGit.style.top = window.innerHeight - geriGit.getBoundingClientRect().height - 5 + "px";
+      ileriGit.style.left = window.innerWidth - ileriGit.getBoundingClientRect().width - 5 + "px";
+      ileriGit.style.top = window.innerHeight - ileriGit.getBoundingClientRect().height - 5 + "px";
     </script>
   </body>
 </html>
